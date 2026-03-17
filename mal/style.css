@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #4CAF50;
+}
+ 
+h1 { font-size: 2.5em; }
+ 
+#brett {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+ 
+.hull {
+  width: 120px;
+  height: 120px;
+  background-color: #654321; /* Fallback color */
+  background-image: url('assets/Gave.jpg'); /* Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3em;
+  cursor: pointer;
+  user-select: none;
+  border: 4px solid #4a2f14;
+}
+
+.hull:hover {
+  transform: scale(1.05);
+}
+ 
+.mole {
+  width: 90px;
+  height: 90px;
+  pointer-events: none;
+}
+ 
+button {
+  font-size: 1.2em;
+  padding: 10px 30px;
+  background-color: #FF6347;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+ 
+button:hover {
+  background-color: #FF4500;
+}
+

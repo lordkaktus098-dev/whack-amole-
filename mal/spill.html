@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whack-a-Mole!</title>
+    <link rel="stylesheet" href="style.css"> <!--link til stylesheet-->
+</head>
+
+<body>
+
+    <h1>🐭 Wack-a-Epstein!</h1>
+    <p>poeng: <span id="poeng">0</span> </p> <!--viser poeng-->
+    <p>Tid igjen: <span id="tid">30</span> sekunder</p> <!--viser nedtelling av tid når spillet har startet-->
+    <button onclick="startSpill ()"> Start spillet!</button> <!--Knapp for å starte spillet-->
+
+    <!--dette er spillbretttet-->
+    <div id="brett">
+
+        <div class="hull" onclick="slaa(this)"></div>
+        <div class="hull" onclick="slaa(this)"></div>
+        <div class="hull" onclick="slaa(this)"></div>
+        <div class="hull" onclick="slaa(this)"></div>
+        <div class="hull" onclick="slaa(this)"></div>
+        <div class="hull" onclick="slaa(this)"></div>
+        <div class="hull" onclick="slaa(this)"></div>
+        <div class="hull" onclick="slaa(this)"></div>
+        <div class="hull" onclick="slaa(this)"></div>
+ 
+    </div>
+
+    <!--Kobler scriptet til HTML-->
+    <script src="script.js"></script>
+</body>
+
+</html>
